@@ -1,0 +1,183 @@
+{
+  "discarded_external_in_articles": [
+    {
+      "source": "art_4",
+      "matched": "Article 1(1)",
+      "context": "' means a service as defined in point (b) of Article 1(1) of Directive (EU) 2015/1535 of the European Parliament"
+    },
+    {
+      "source": "art_45",
+      "matched": "Article 25(6)",
+      "context": "rticle and decisions adopted on the basis of Article 25(6) of Directive 95/46/EC. 5. The Commission shall, where "
+    },
+    {
+      "source": "art_45",
+      "matched": "Article 25(6)",
+      "context": "ns adopted by the Commission on the basis of Article 25(6) of Directive 95/46/EC shall remain in force until amen"
+    },
+    {
+      "source": "art_46",
+      "matched": "Article 26(2)",
+      "context": "ate or supervisory authority on the basis of Article 26(2) of Directive 95/46/EC shall remain valid until amended"
+    },
+    {
+      "source": "art_46",
+      "matched": "Article 26(4)",
+      "context": "ns adopted by the Commission on the basis of Article 26(4) of Directive 95/46/EC shall remain in force until amen"
+    },
+    {
+      "source": "art_93",
+      "matched": "Article 5",
+      "context": ". Where reference is made to this paragraph, Article 5 of Regulation (EU) No 182/2011 shall apply. 3. Where r"
+    },
+    {
+      "source": "art_93",
+      "matched": "Article 8",
+      "context": ". Where reference is made to this paragraph, Article 8 of Regulation (EU) No 182/2011, in conjunction with Ar"
+    },
+    {
+      "source": "art_94",
+      "matched": "Article 29",
+      "context": "e Processing of Personal Data established by Article 29 of Directive 95/46/EC shall be construed as references"
+    },
+    {
+      "source": "art_97",
+      "matched": "Article 25(6)",
+      "context": "lation and decisions adopted on the basis of Article 25(6) of Directive 95/46/EC; (b) Chapter VII on cooperation "
+    }
+  ],
+  "discarded_external_in_recitals": [
+    {
+      "source": "rct_1",
+      "matched": "Article 8(1)",
+      "context": "ing of personal data is a fundamental right. Article 8(1) of the Charter of Fundamental Rights of the European U"
+    },
+    {
+      "source": "rct_1",
+      "matched": "Article 16(1)",
+      "context": "ts of the European Union (the 'Charter') and Article 16(1) of the Treaty on the Functioning of the European Union"
+    },
+    {
+      "source": "rct_106",
+      "matched": "Article 26(4)",
+      "context": "ons adopted on the basis of Article 25(6) or Article 26(4) of Directive 95/46/EC. In its adequacy decisions, the "
+    },
+    {
+      "source": "rct_141",
+      "matched": "Article 47",
+      "context": "effective judicial remedy in accordance with Article 47 of the Charter if the data subject considers that his "
+    },
+    {
+      "source": "rct_153",
+      "matched": "Article 11",
+      "context": " expression and information, as enshrined in Article 11 of the Charter. This should apply in particular to the"
+    },
+    {
+      "source": "rct_170",
+      "matched": "Article 5",
+      "context": " the principle of subsidiarity as set out in Article 5 of the Treaty on European Union (TEU). In accordance w"
+    },
+    {
+      "source": "rct_172",
+      "matched": "Article 28(2)",
+      "context": " Supervisor was consulted in accordance with Article 28(2) of Regulation (EC) No 45/2001 and delivered an opinion"
+    }
+  ],
+  "validation": {
+    "counts": {
+      "articles_count": {
+        "got": 99,
+        "expected": 99,
+        "ok": true
+      },
+      "recitals_count": {
+        "got": 173,
+        "expected": 173,
+        "ok": true
+      },
+      "chapters_count": {
+        "got": 11,
+        "expected": 11,
+        "ok": true
+      }
+    },
+    "missing_articles": [],
+    "missing_recitals": [],
+    "articles_with_no_title": [],
+    "articles_with_empty_text": [],
+    "articles_with_no_chapter": [],
+    "dangling_references": [],
+    "isolated_articles": [
+      1,
+      50,
+      52,
+      53,
+      72,
+      73,
+      75,
+      81,
+      85,
+      86,
+      87,
+      88,
+      91,
+      94,
+      95,
+      96,
+      99
+    ],
+    "edges": {
+      "references": 465,
+      "unique_reference_pairs": 322,
+      "elaborates": 8,
+      "article_to_chapter": 18
+    },
+    "discarded_external": {
+      "in_articles": 9,
+      "in_recitals": 7
+    },
+    "most_referenced": [
+      [
+        42,
+        21
+      ],
+      [
+        43,
+        18
+      ],
+      [
+        46,
+        16
+      ],
+      [
+        17,
+        15
+      ],
+      [
+        58,
+        15
+      ],
+      [
+        9,
+        14
+      ],
+      [
+        16,
+        14
+      ],
+      [
+        18,
+        14
+      ],
+      [
+        21,
+        14
+      ],
+      [
+        15,
+        13
+      ]
+    ],
+    "recitals_with_article_link": 5
+  }
+}
