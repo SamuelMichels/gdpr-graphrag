@@ -1,0 +1,32 @@
+# secrets
+.env
+
+# raw source — regenerable, see `make fetch`
+data/raw/*
+!data/raw/.gitkeep
+
+# parsed corpus IS committed: the regulation is a 2016 constant, not changing data.
+# Committing it means `docker compose up` works without EUR-Lex being reachable,
+# and the audit report is the evidence behind the extraction claims.
+data/out/*
+!data/out/.gitkeep
+!data/out/gdpr.json
+!data/out/parse_report.json
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# neo4j container volumes
+.neo4j/
+
+# editors / os
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
