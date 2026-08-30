@@ -1,0 +1,23 @@
+services:
+  neo4j:
+    # Pinned to a CalVer minor, patch floating: patches are fixes only, so
+    # floating them is free. Aura tracks the current line, so the local stack
+    # must too - Cypher 25 is the default from 2026.02 on, and developing
+    # against Cypher 5 would diverge from the deployment target.
+    image: neo4j:2026.07-community
+    container_name: gdpr-neo4j
+    ports:
+      - "7474:7474"   # Neo4j Browser
+      - "7687:7687"   # Bolt
+    environment:
+      NEO4J_AUTH: "neo4j/${NEO4J_LOCAL_PASSWORD:-changeme-local-only}"
+      NEO4J_server_memory_heap_max__size: "1G"
+      NEO4J_server_memory_pagecache_size: "512M"
+    volumes:
+      - ./.neo4j/data:/data
+      - ./.neo4j/logs:/logs
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://localhost:7474 >/dev/null || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
