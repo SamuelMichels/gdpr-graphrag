@@ -1,9 +1,10 @@
-.PHONY: help install fetch data test lint neo4j-up neo4j-down neo4j-logs clean
+.PHONY: help install fetch data load test lint neo4j-up neo4j-down neo4j-logs clean
 
 help:
 	@echo "install     install dependencies (editable, with dev extras)"
 	@echo "fetch       download the GDPR source HTML from EUR-Lex"
 	@echo "data        parse the source into data/out/gdpr.json"
+	@echo "load        load data/out/gdpr.json into Neo4j (needs neo4j-up)"
 	@echo "test        run the test suite"
 	@echo "lint        run ruff"
 	@echo "neo4j-up    start local Neo4j (http://localhost:7474)"
@@ -17,6 +18,9 @@ fetch:
 
 data:
 	python -m gdpr_graphrag.parse_gdpr
+
+load:
+	python -m gdpr_graphrag.load_neo4j
 
 test:
 	pytest -q
