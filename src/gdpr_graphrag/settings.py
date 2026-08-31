@@ -5,7 +5,13 @@ from __future__ import annotations
 import os
 from pathlib import Path
 
+from dotenv import load_dotenv
+
 ROOT = Path(__file__).resolve().parents[2]
+
+# .env is read here and nowhere else. Without this call every NEO4J_* below silently
+# falls back to its default and the driver fails at connect time with a bare auth error.
+load_dotenv(ROOT / ".env")
 
 DATA_RAW = ROOT / "data" / "raw"
 DATA_OUT = ROOT / "data" / "out"
