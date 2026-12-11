@@ -1,6 +1,11 @@
 {
   "discarded_external_in_articles": [
     {
+      "source": "art_2",
+      "matched": "Articles 12 to 15",
+      "context": "y rules of intermediary service providers in Articles 12 to 15 of that Directive."
+    },
+    {
       "source": "art_4",
       "matched": "Article 1(1)",
       "context": "' means a service as defined in point (b) of Article 1(1) of Directive (EU) 2015/1535 of the European Parliament"
@@ -58,6 +63,21 @@
       "context": "ts of the European Union (the 'Charter') and Article 16(1) of the Treaty on the Functioning of the European Union"
     },
     {
+      "source": "rct_12",
+      "matched": "Article 16(2)",
+      "context": "Article 16(2) TFEU mandates the European Parliament and the Council "
+    },
+    {
+      "source": "rct_13",
+      "matched": "Article 2",
+      "context": "nd medium-sized enterprises should draw from Article 2 of the Annex to Commission Recommendation 2003/361/EC "
+    },
+    {
+      "source": "rct_21",
+      "matched": "Articles 12 to 15",
+      "context": "y rules of intermediary service providers in Articles 12 to 15 of that Directive. That Directive seeks to contribute "
+    },
+    {
       "source": "rct_106",
       "matched": "Article 26(4)",
       "context": "ons adopted on the basis of Article 25(6) or Article 26(4) of Directive 95/46/EC. In its adequacy decisions, the "
@@ -68,9 +88,69 @@
       "context": "effective judicial remedy in accordance with Article 47 of the Charter if the data subject considers that his "
     },
     {
+      "source": "rct_143",
+      "matched": "Article 263",
+      "context": "Justice under the conditions provided for in Article 263 TFEU. As addressees of such decisions, the supervisory"
+    },
+    {
+      "source": "rct_143",
+      "matched": "Article 263",
+      "context": "f being notified of them, in accordance with Article 263 TFEU. Where decisions of the Board are of direct and i"
+    },
+    {
+      "source": "rct_143",
+      "matched": "Article 263",
+      "context": "the website of the Board, in accordance with Article 263 TFEU. Without prejudice to this right under Article 26"
+    },
+    {
+      "source": "rct_143",
+      "matched": "Article 263",
+      "context": " TFEU. Without prejudice to this right under Article 263 TFEU, each natural or legal person should have an effe"
+    },
+    {
+      "source": "rct_143",
+      "matched": "Article 267",
+      "context": "udgment, may, or in the case provided for in Article 267 TFEU, must, request the Court of Justice to give a pre"
+    },
+    {
+      "source": "rct_143",
+      "matched": "Article 267",
+      "context": "y to the Court of Justice in accordance with Article 267 TFEU as interpreted by the Court of Justice, where it "
+    },
+    {
+      "source": "rct_143",
+      "matched": "Article 263",
+      "context": "d not done so within the period laid down in Article 263 TFEU."
+    },
+    {
+      "source": "rct_150",
+      "matched": "Articles 101 and 102",
+      "context": "tood to be an undertaking in accordance with Articles 101 and 102 TFEU for those purposes. Where administrative fines ar"
+    },
+    {
       "source": "rct_153",
       "matched": "Article 11",
       "context": " expression and information, as enshrined in Article 11 of the Charter. This should apply in particular to the"
+    },
+    {
+      "source": "rct_159",
+      "matched": "Article 179(1)",
+      "context": "ake into account the Union's objective under Article 179(1) TFEU of achieving a European Research Area. Scientific"
+    },
+    {
+      "source": "rct_163",
+      "matched": "Article 338(2)",
+      "context": "ith the statistical principles as set out in Article 338(2) TFEU, while national statistics should also comply wit"
+    },
+    {
+      "source": "rct_165",
+      "matched": "Article 17",
+      "context": "ities in the Member States, as recognised in Article 17 TFEU."
+    },
+    {
+      "source": "rct_166",
+      "matched": "Article 290",
+      "context": ", the power to adopt acts in accordance with Article 290 TFEU should be delegated to the Commission. In particu"
     },
     {
       "source": "rct_170",
@@ -127,14 +207,14 @@
       99
     ],
     "edges": {
-      "references": 465,
-      "unique_reference_pairs": 322,
-      "elaborates": 8,
+      "references": 461,
+      "unique_reference_pairs": 318,
+      "elaborates": 1,
       "article_to_chapter": 18
     },
     "discarded_external": {
-      "in_articles": 9,
-      "in_recitals": 7
+      "in_articles": 10,
+      "in_recitals": 22
     },
     "most_referenced": [
       [
@@ -174,10 +254,10 @@
         14
       ],
       [
-        15,
+        6,
         13
       ]
     ],
-    "recitals_with_article_link": 5
+    "recitals_with_article_link": 1
   }
 }

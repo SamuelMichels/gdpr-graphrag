@@ -1,0 +1,20 @@
+[
+  {"kind": "single", "expected": [33], "question": "How long does a controller have to report a personal data breach to the supervisory authority?"},
+  {"kind": "single", "expected": [35], "question": "What must a data protection impact assessment contain?"},
+  {"kind": "single", "expected": [20], "question": "Can I receive my data in a machine-readable format and move it to another provider?"},
+  {"kind": "single", "expected": [37], "question": "Which organisations have to appoint a data protection officer?"},
+  {"kind": "multi", "expected": [4, 7], "question": "What does consent mean and what conditions make it valid?"},
+  {"kind": "multi", "expected": [28, 44, 46], "question": "What obligations apply to a processor transferring personal data outside the EU?"},
+  {"kind": "multi", "expected": [17, 89], "question": "What are the exceptions to the right to erasure, and what safeguards apply when data is kept for archiving or research?"},
+  {"kind": "multi", "expected": [15, 83], "question": "What fine can a company receive for ignoring a request for access to personal data?"},
+  {"kind": "multi", "expected": [9, 89], "question": "When may health data be used for scientific research without consent, and with which safeguards?"},
+  {"kind": "multi", "expected": [35, 36], "question": "Our impact assessment shows a high risk we cannot mitigate. What do we have to do next?"},
+  {"kind": "multi", "expected": [28, 42], "question": "Can a certification be used to show that a processor offers sufficient guarantees?"},
+  {"kind": "multi", "expected": [56, 60, 65], "question": "Which authority leads when processing spans several Member States, and what happens if the authorities disagree?"},
+  {"kind": "multi", "expected": [17, 21], "question": "If I object to direct marketing, does the company also have to delete my data?"},
+  {"kind": "multi", "expected": [8, 12], "question": "From what age can a child consent to an online service, and how must information for children be worded?"},
+  {"kind": "multi", "expected": [3, 27], "question": "Does the regulation apply to a company with no EU office, and who must it designate in the Union?"},
+  {"kind": "multi", "expected": [79, 82], "question": "Who pays compensation for damage caused by unlawful processing, and before which courts can I claim it?"},
+  {"kind": "unanswerable", "expected": [], "question": "What is the corporate tax rate in Ireland?"},
+  {"kind": "unanswerable", "expected": [], "question": "How many vacation days must an employer grant under EU law?"}
+]

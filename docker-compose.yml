@@ -21,3 +21,25 @@ services:
       interval: 10s
       timeout: 5s
       retries: 12
+
+  # One-shot: loads the graph and embeds whatever is not embedded yet, then exits.
+  index:
+    build: .
+    command: sh -c "python -m gdpr_graphrag.load_neo4j && python -m gdpr_graphrag.embed"
+    environment: &app-env
+      NEO4J_URI: bolt://neo4j:7687
+      NEO4J_USER: neo4j
+      NEO4J_PASSWORD: ${NEO4J_LOCAL_PASSWORD:-changeme-local-only}
+      GOOGLE_API_KEY: ${GOOGLE_API_KEY:-}
+    depends_on:
+      neo4j:
+        condition: service_healthy
+
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment: *app-env
+    depends_on:
+      index:
+        condition: service_completed_successfully

@@ -1,7 +1,8 @@
 .git
 .venv
 __pycache__/
-data/
+data/raw/
+tests/
 .neo4j/
 .env
 *.md

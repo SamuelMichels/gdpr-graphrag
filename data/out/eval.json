@@ -1,0 +1,1410 @@
+{
+  "embedding_model": "gemini-embedding-2",
+  "answer_model": "gemini-3.5-flash-lite",
+  "summary": {
+    "single": {
+      "vector": {
+        "2": {
+          "recall": 1.0,
+          "complete": 4,
+          "questions": 4
+        },
+        "4": {
+          "recall": 1.0,
+          "complete": 4,
+          "questions": 4
+        },
+        "6": {
+          "recall": 1.0,
+          "complete": 4,
+          "questions": 4
+        },
+        "8": {
+          "recall": 1.0,
+          "complete": 4,
+          "questions": 4
+        }
+      },
+      "hybrid": {
+        "2": {
+          "recall": 1.0,
+          "complete": 4,
+          "questions": 4
+        },
+        "4": {
+          "recall": 1.0,
+          "complete": 4,
+          "questions": 4
+        },
+        "6": {
+          "recall": 1.0,
+          "complete": 4,
+          "questions": 4
+        },
+        "8": {
+          "recall": 1.0,
+          "complete": 4,
+          "questions": 4
+        }
+      }
+    },
+    "multi": {
+      "vector": {
+        "2": {
+          "recall": 0.875,
+          "complete": 9,
+          "questions": 12
+        },
+        "4": {
+          "recall": 0.972,
+          "complete": 11,
+          "questions": 12
+        },
+        "6": {
+          "recall": 1.0,
+          "complete": 12,
+          "questions": 12
+        },
+        "8": {
+          "recall": 1.0,
+          "complete": 12,
+          "questions": 12
+        }
+      },
+      "hybrid": {
+        "2": {
+          "recall": 0.792,
+          "complete": 7,
+          "questions": 12
+        },
+        "4": {
+          "recall": 0.944,
+          "complete": 11,
+          "questions": 12
+        },
+        "6": {
+          "recall": 0.944,
+          "complete": 11,
+          "questions": 12
+        },
+        "8": {
+          "recall": 0.972,
+          "complete": 11,
+          "questions": 12
+        }
+      }
+    },
+    "answers_with_expected_status": "18/18"
+  },
+  "questions": [
+    {
+      "kind": "single",
+      "expected": [
+        33
+      ],
+      "question": "How long does a controller have to report a personal data breach to the supervisory authority?",
+      "vector": {
+        "2": [
+          33,
+          34
+        ],
+        "4": [
+          33,
+          34,
+          66,
+          78
+        ],
+        "6": [
+          33,
+          34,
+          66,
+          78,
+          77,
+          12
+        ],
+        "8": [
+          33,
+          34,
+          66,
+          78,
+          77,
+          12,
+          60,
+          61
+        ]
+      },
+      "hybrid": {
+        "2": [
+          33,
+          34
+        ],
+        "4": [
+          33,
+          34,
+          12,
+          70
+        ],
+        "6": [
+          33,
+          34,
+          66,
+          12,
+          60,
+          61
+        ],
+        "8": [
+          33,
+          34,
+          66,
+          78,
+          77,
+          12,
+          60,
+          61
+        ]
+      },
+      "status": "answered",
+      "answer": "The controller shall notify the personal data breach to the supervisory authority without undue delay and, where feasible, not later than 72 hours after having become aware of it, unless the breach is unlikely to result in a risk to the rights and freedoms of natural persons (Article 33(1)).",
+      "citations": [
+        33
+      ]
+    },
+    {
+      "kind": "single",
+      "expected": [
+        35
+      ],
+      "question": "What must a data protection impact assessment contain?",
+      "vector": {
+        "2": [
+          35,
+          36
+        ],
+        "4": [
+          35,
+          36,
+          33,
+          25
+        ],
+        "6": [
+          35,
+          36,
+          33,
+          25,
+          30,
+          47
+        ],
+        "8": [
+          35,
+          36,
+          33,
+          25,
+          30,
+          47,
+          32,
+          15
+        ]
+      },
+      "hybrid": {
+        "2": [
+          35,
+          36
+        ],
+        "4": [
+          35,
+          36,
+          39,
+          28
+        ],
+        "6": [
+          35,
+          36,
+          33,
+          39,
+          28,
+          34
+        ],
+        "8": [
+          35,
+          36,
+          33,
+          25,
+          39,
+          28,
+          34,
+          64
+        ]
+      },
+      "status": "answered",
+      "answer": "According to Article 35(7), a data protection impact assessment must contain at least: (a) a systematic description of the envisaged processing operations and the purposes of the processing, including the legitimate interest pursued by the controller where applicable; (b) an assessment of the necessity and proportionality of the processing operations in relation to the purposes; (c) an assessment of the risks to the rights and freedoms of data subjects; and (d) the measures envisaged to address the risks, including safeguards, security measures, and mechanisms to ensure the protection of personal data and demonstrate compliance with the Regulation.",
+      "citations": [
+        35
+      ]
+    },
+    {
+      "kind": "single",
+      "expected": [
+        20
+      ],
+      "question": "Can I receive my data in a machine-readable format and move it to another provider?",
+      "vector": {
+        "2": [
+          20,
+          45
+        ],
+        "4": [
+          20,
+          45,
+          13,
+          15
+        ],
+        "6": [
+          20,
+          45,
+          13,
+          15,
+          12,
+          61
+        ],
+        "8": [
+          20,
+          45,
+          13,
+          15,
+          12,
+          61,
+          44,
+          46
+        ]
+      },
+      "hybrid": {
+        "2": [
+          20,
+          12
+        ],
+        "4": [
+          20,
+          45,
+          12,
+          46
+        ],
+        "6": [
+          20,
+          45,
+          13,
+          12,
+          46,
+          17
+        ],
+        "8": [
+          20,
+          45,
+          13,
+          15,
+          12,
+          46,
+          17,
+          49
+        ]
+      },
+      "status": "answered",
+      "answer": "Yes, you have the right to receive the personal data concerning you, which you have provided to a controller, in a structured, commonly used and machine-readable format, and you have the right to transmit those data to another controller without hindrance, provided that the processing is based on consent or a contract and is carried out by automated means, and where technically feasible, you can have the data transmitted directly from one controller to another.",
+      "citations": [
+        20
+      ]
+    },
+    {
+      "kind": "single",
+      "expected": [
+        37
+      ],
+      "question": "Which organisations have to appoint a data protection officer?",
+      "vector": {
+        "2": [
+          37,
+          39
+        ],
+        "4": [
+          37,
+          39,
+          38,
+          27
+        ],
+        "6": [
+          37,
+          39,
+          38,
+          27,
+          54,
+          35
+        ],
+        "8": [
+          37,
+          39,
+          38,
+          27,
+          54,
+          35,
+          51,
+          28
+        ]
+      },
+      "hybrid": {
+        "2": [
+          37,
+          39
+        ],
+        "4": [
+          37,
+          39,
+          38,
+          35
+        ],
+        "6": [
+          37,
+          39,
+          38,
+          35,
+          36,
+          47
+        ],
+        "8": [
+          37,
+          39,
+          38,
+          27,
+          35,
+          36,
+          4,
+          47
+        ]
+      },
+      "status": "answered",
+      "answer": "The controller and the processor must designate a data protection officer when: (a) the processing is carried out by a public authority or body, except for courts acting in their judicial capacity; (b) their core activities consist of processing operations requiring regular and systematic monitoring of data subjects on a large scale; or (c) their core activities consist of processing on a large scale of special categories of data pursuant to Article 9 and personal data relating to criminal convictions and offences referred to in Article 10. Additionally, Union or Member State law may require the designation of a data protection officer in other cases.",
+      "citations": [
+        37
+      ]
+    },
+    {
+      "kind": "multi",
+      "expected": [
+        4,
+        7
+      ],
+      "question": "What does consent mean and what conditions make it valid?",
+      "vector": {
+        "2": [
+          4,
+          7
+        ],
+        "4": [
+          4,
+          7,
+          6,
+          8
+        ],
+        "6": [
+          4,
+          7,
+          6,
+          8,
+          22,
+          9
+        ],
+        "8": [
+          4,
+          7,
+          6,
+          8,
+          22,
+          9,
+          5,
+          83
+        ]
+      },
+      "hybrid": {
+        "2": [
+          4,
+          27
+        ],
+        "4": [
+          4,
+          7,
+          83,
+          27
+        ],
+        "6": [
+          4,
+          7,
+          6,
+          8,
+          9,
+          83
+        ],
+        "8": [
+          4,
+          7,
+          6,
+          8,
+          9,
+          83,
+          17,
+          13
+        ]
+      },
+      "status": "answered",
+      "answer": "Consent of the data subject means any freely given, specific, informed and unambiguous indication of the data subject's wishes by a statement or clear affirmative action signifying agreement to personal data processing (Article 4(11)). To be valid, the controller must be able to demonstrate that the data subject consented (Article 7(1)). If given in a written declaration concerning other matters, the consent request must be clearly distinguishable, intelligible, easily accessible, and in clear and plain language (Article 7(2)). The data subject has the right to withdraw consent at any time as easily as to give it, without affecting prior lawfulness, and must be informed of this before giving consent (Article 7(3)). When assessing if consent is freely given, utmost account is taken of whether the performance of a contract or service is conditional on consent not necessary for that contract (Article 7(4)).",
+      "citations": [
+        4,
+        7
+      ]
+    },
+    {
+      "kind": "multi",
+      "expected": [
+        28,
+        44,
+        46
+      ],
+      "question": "What obligations apply to a processor transferring personal data outside the EU?",
+      "vector": {
+        "2": [
+          28,
+          30
+        ],
+        "4": [
+          28,
+          30,
+          48,
+          46
+        ],
+        "6": [
+          28,
+          30,
+          48,
+          46,
+          29,
+          44
+        ],
+        "8": [
+          28,
+          30,
+          48,
+          46,
+          29,
+          44,
+          49,
+          45
+        ]
+      },
+      "hybrid": {
+        "2": [
+          28,
+          32
+        ],
+        "4": [
+          28,
+          30,
+          49,
+          32
+        ],
+        "6": [
+          28,
+          30,
+          48,
+          49,
+          45,
+          32
+        ],
+        "8": [
+          28,
+          30,
+          48,
+          46,
+          49,
+          45,
+          32,
+          42
+        ]
+      },
+      "status": "answered",
+      "answer": "A processor transferring personal data to a third country or an international organisation must comply with the conditions for transfers under Chapter V, which includes providing appropriate safeguards and ensuring enforceable data subject rights and effective legal remedies in the absence of an adequacy decision (Article 46(1)), or relying on approved binding corporate rules, standard data protection clauses, or specific derogations. Furthermore, processing by a processor must be governed by a contract or legal act stipulating that the processor processes personal data only on documented instructions from the controller, including regarding data transfers to a third country or international organisation, unless required to do so by Union or Member State law (Article 28(3)(a)).",
+      "citations": [
+        28,
+        46
+      ]
+    },
+    {
+      "kind": "multi",
+      "expected": [
+        17,
+        89
+      ],
+      "question": "What are the exceptions to the right to erasure, and what safeguards apply when data is kept for archiving or research?",
+      "vector": {
+        "2": [
+          17,
+          89
+        ],
+        "4": [
+          17,
+          89,
+          21,
+          23
+        ],
+        "6": [
+          17,
+          89,
+          21,
+          23,
+          9,
+          18
+        ],
+        "8": [
+          17,
+          89,
+          21,
+          23,
+          9,
+          18,
+          5,
+          30
+        ]
+      },
+      "hybrid": {
+        "2": [
+          17,
+          89
+        ],
+        "4": [
+          17,
+          89,
+          21,
+          23
+        ],
+        "6": [
+          17,
+          89,
+          21,
+          23,
+          9,
+          18
+        ],
+        "8": [
+          17,
+          89,
+          21,
+          23,
+          9,
+          18,
+          5,
+          20
+        ]
+      },
+      "status": "answered",
+      "answer": "The right to erasure does not apply to the extent that processing is necessary for: exercising the right of freedom of expression and information; compliance with a legal obligation or performing a task in the public interest or official authority; reasons of public interest in public health; archiving purposes in the public interest, scientific or historical research, or statistical purposes, where the right would render impossible or seriously impair the objectives of that processing; or for the establishment, exercise, or defence of legal claims (Article 17(3)). Processing for archiving, scientific, historical research, or statistical purposes must be subject to appropriate safeguards for the rights and freedoms of the data subject, ensuring technical and organisational measures for data minimisation, such as pseudonymisation or further processing that prevents or no longer permits identification (Article 89(1)).",
+      "citations": [
+        17,
+        89
+      ]
+    },
+    {
+      "kind": "multi",
+      "expected": [
+        15,
+        83
+      ],
+      "question": "What fine can a company receive for ignoring a request for access to personal data?",
+      "vector": {
+        "2": [
+          12,
+          83
+        ],
+        "4": [
+          12,
+          83,
+          15,
+          82
+        ],
+        "6": [
+          12,
+          83,
+          15,
+          82,
+          78,
+          58
+        ],
+        "8": [
+          12,
+          83,
+          15,
+          82,
+          78,
+          58,
+          16,
+          61
+        ]
+      },
+      "hybrid": {
+        "2": [
+          12,
+          83
+        ],
+        "4": [
+          12,
+          83,
+          15,
+          58
+        ],
+        "6": [
+          12,
+          83,
+          15,
+          58,
+          16,
+          18
+        ],
+        "8": [
+          12,
+          83,
+          15,
+          82,
+          58,
+          16,
+          79,
+          18
+        ]
+      },
+      "status": "answered",
+      "answer": "Infringements of the data subjects' rights pursuant to Articles 12 to 22 are subject to administrative fines up to 20 000 000 EUR, or in the case of an undertaking, up to 4 % of the total worldwide annual turnover of the preceding financial year, whichever is higher, in accordance with Article 83(2). Article 83(5)",
+      "citations": [
+        83
+      ]
+    },
+    {
+      "kind": "multi",
+      "expected": [
+        9,
+        89
+      ],
+      "question": "When may health data be used for scientific research without consent, and with which safeguards?",
+      "vector": {
+        "2": [
+          89,
+          9
+        ],
+        "4": [
+          89,
+          9,
+          4,
+          17
+        ],
+        "6": [
+          89,
+          9,
+          4,
+          17,
+          21,
+          36
+        ],
+        "8": [
+          89,
+          9,
+          4,
+          17,
+          21,
+          36,
+          23,
+          6
+        ]
+      },
+      "hybrid": {
+        "2": [
+          89,
+          9
+        ],
+        "4": [
+          89,
+          9,
+          17,
+          21
+        ],
+        "6": [
+          89,
+          9,
+          4,
+          17,
+          21,
+          6
+        ],
+        "8": [
+          89,
+          9,
+          4,
+          17,
+          21,
+          23,
+          6,
+          14
+        ]
+      },
+      "status": "answered",
+      "answer": "The prohibition on processing health data does not apply if processing is necessary for scientific research purposes in accordance with Article 89(1), based on Union or Member State law that is proportionate to the aim pursued, respects the essence of the right to data protection, and provides suitable and specific measures to safeguard fundamental rights and interests (Article 9(2)(j)). These processing activities are subject to appropriate safeguards ensuring technical and organisational measures for data minimisation, which may include pseudonymisation or further processing that prevents the identification of data subjects (Article 89(1)).",
+      "citations": [
+        9,
+        89
+      ]
+    },
+    {
+      "kind": "multi",
+      "expected": [
+        35,
+        36
+      ],
+      "question": "Our impact assessment shows a high risk we cannot mitigate. What do we have to do next?",
+      "vector": {
+        "2": [
+          36,
+          35
+        ],
+        "4": [
+          36,
+          35,
+          34,
+          33
+        ],
+        "6": [
+          36,
+          35,
+          34,
+          33,
+          66,
+          45
+        ],
+        "8": [
+          36,
+          35,
+          34,
+          33,
+          66,
+          45,
+          18,
+          22
+        ]
+      },
+      "hybrid": {
+        "2": [
+          36,
+          35
+        ],
+        "4": [
+          36,
+          35,
+          58,
+          64
+        ],
+        "6": [
+          36,
+          35,
+          34,
+          33,
+          58,
+          64
+        ],
+        "8": [
+          36,
+          35,
+          34,
+          33,
+          58,
+          64,
+          23,
+          12
+        ]
+      },
+      "status": "answered",
+      "answer": "You must consult the supervisory authority prior to processing pursuant to Article 36(1). When doing so, you must provide the supervisory authority with the information specified in Article 36(3), including your respective responsibilities (if applicable), the purposes and means of the intended processing, the measures and safeguards provided to protect rights and freedoms, the contact details of the data protection officer (if applicable), the data protection impact assessment provided for in Article 35, and any other information requested by the supervisory authority.",
+      "citations": [
+        36
+      ]
+    },
+    {
+      "kind": "multi",
+      "expected": [
+        28,
+        42
+      ],
+      "question": "Can a certification be used to show that a processor offers sufficient guarantees?",
+      "vector": {
+        "2": [
+          28,
+          42
+        ],
+        "4": [
+          28,
+          42,
+          25,
+          32
+        ],
+        "6": [
+          28,
+          42,
+          25,
+          32,
+          43,
+          24
+        ],
+        "8": [
+          28,
+          42,
+          25,
+          32,
+          43,
+          24,
+          29,
+          46
+        ]
+      },
+      "hybrid": {
+        "2": [
+          28,
+          42
+        ],
+        "4": [
+          28,
+          42,
+          25,
+          32
+        ],
+        "6": [
+          28,
+          42,
+          25,
+          32,
+          43,
+          24
+        ],
+        "8": [
+          28,
+          42,
+          25,
+          32,
+          43,
+          24,
+          46,
+          82
+        ]
+      },
+      "status": "answered",
+      "answer": "Yes, adherence of a processor to an approved certification mechanism may be used as an element to demonstrate sufficient guarantees.",
+      "citations": [
+        28
+      ]
+    },
+    {
+      "kind": "multi",
+      "expected": [
+        56,
+        60,
+        65
+      ],
+      "question": "Which authority leads when processing spans several Member States, and what happens if the authorities disagree?",
+      "vector": {
+        "2": [
+          56,
+          60
+        ],
+        "4": [
+          56,
+          60,
+          62,
+          65
+        ],
+        "6": [
+          56,
+          60,
+          62,
+          65,
+          51,
+          4
+        ],
+        "8": [
+          56,
+          60,
+          62,
+          65,
+          51,
+          4,
+          68,
+          40
+        ]
+      },
+      "hybrid": {
+        "2": [
+          56,
+          60
+        ],
+        "4": [
+          56,
+          60,
+          62,
+          65
+        ],
+        "6": [
+          56,
+          60,
+          62,
+          65,
+          40,
+          55
+        ],
+        "8": [
+          56,
+          60,
+          62,
+          65,
+          68,
+          40,
+          55,
+          63
+        ]
+      },
+      "status": "answered",
+      "answer": "The supervisory authority of the main establishment or single establishment of the controller or processor acts as the lead supervisory authority for cross-border processing (Article 56(1)). If a supervisory authority concerned raises a relevant and reasoned objection to the lead authority's draft decision and the lead authority does not follow it or considers it not relevant or reasoned, the matter must be submitted to the consistency mechanism (Article 60(4)), leading the Board to adopt a binding dispute resolution decision (Article 65(1)).",
+      "citations": [
+        56,
+        60,
+        65
+      ]
+    },
+    {
+      "kind": "multi",
+      "expected": [
+        17,
+        21
+      ],
+      "question": "If I object to direct marketing, does the company also have to delete my data?",
+      "vector": {
+        "2": [
+          21,
+          17
+        ],
+        "4": [
+          21,
+          17,
+          18,
+          19
+        ],
+        "6": [
+          21,
+          17,
+          18,
+          19,
+          13,
+          15
+        ],
+        "8": [
+          21,
+          17,
+          18,
+          19,
+          13,
+          15,
+          14,
+          5
+        ]
+      },
+      "hybrid": {
+        "2": [
+          21,
+          17
+        ],
+        "4": [
+          21,
+          17,
+          18,
+          19
+        ],
+        "6": [
+          21,
+          17,
+          18,
+          19,
+          6,
+          58
+        ],
+        "8": [
+          21,
+          17,
+          18,
+          19,
+          16,
+          6,
+          58,
+          23
+        ]
+      },
+      "status": "answered",
+      "answer": "Where the data subject objects to processing for direct marketing purposes, the personal data shall no longer be processed for such purposes, and the data subject has the right to obtain erasure where they object to processing pursuant to Article 21(2) and there are no overriding legitimate grounds.",
+      "citations": [
+        17,
+        21
+      ]
+    },
+    {
+      "kind": "multi",
+      "expected": [
+        8,
+        12
+      ],
+      "question": "From what age can a child consent to an online service, and how must information for children be worded?",
+      "vector": {
+        "2": [
+          8,
+          12
+        ],
+        "4": [
+          8,
+          12,
+          7,
+          4
+        ],
+        "6": [
+          8,
+          12,
+          7,
+          4,
+          21,
+          13
+        ],
+        "8": [
+          8,
+          12,
+          7,
+          4,
+          21,
+          13,
+          42,
+          83
+        ]
+      },
+      "hybrid": {
+        "2": [
+          8,
+          83
+        ],
+        "4": [
+          8,
+          12,
+          21,
+          13
+        ],
+        "6": [
+          8,
+          12,
+          7,
+          21,
+          13,
+          83
+        ],
+        "8": [
+          8,
+          12,
+          7,
+          4,
+          21,
+          13,
+          83,
+          6
+        ]
+      },
+      "status": "answered",
+      "answer": "The processing of a child's personal data in relation to the offer of information society services directly to a child is lawful where the child is at least 16 years old, though Member States may provide by law for a lower age that is not below 13 years (Article 8(1)). Information addressed specifically to a child must be provided in a concise, transparent, intelligible, and easily accessible form, using clear and plain language (Article 12(1)).",
+      "citations": [
+        8,
+        12
+      ]
+    },
+    {
+      "kind": "multi",
+      "expected": [
+        3,
+        27
+      ],
+      "question": "Does the regulation apply to a company with no EU office, and who must it designate in the Union?",
+      "vector": {
+        "2": [
+          27,
+          3
+        ],
+        "4": [
+          27,
+          3,
+          4,
+          46
+        ],
+        "6": [
+          27,
+          3,
+          4,
+          46,
+          48,
+          37
+        ],
+        "8": [
+          27,
+          3,
+          4,
+          46,
+          48,
+          37,
+          42,
+          47
+        ]
+      },
+      "hybrid": {
+        "2": [
+          27,
+          3
+        ],
+        "4": [
+          27,
+          3,
+          4,
+          42
+        ],
+        "6": [
+          27,
+          3,
+          4,
+          42,
+          40,
+          51
+        ],
+        "8": [
+          27,
+          3,
+          4,
+          46,
+          42,
+          47,
+          45,
+          14
+        ]
+      },
+      "status": "answered",
+      "answer": "This Regulation applies to the processing of personal data of data subjects who are in the Union by a controller or processor not established in the Union when the activities are related to offering goods or services to them (irrespective of payment) or monitoring their behaviour within the Union, pursuant to Article 3(2). Where Article 3(2) applies, the controller or processor must designate in writing a representative in the Union, except for processing that is occasional, does not involve large-scale processing of special categories of data or criminal conviction data, and is unlikely to result in a risk to natural persons' rights and freedoms, or where the controller or processor is a public authority or body, pursuant to Article 27(1) and (2).",
+      "citations": [
+        3,
+        27
+      ]
+    },
+    {
+      "kind": "multi",
+      "expected": [
+        79,
+        82
+      ],
+      "question": "Who pays compensation for damage caused by unlawful processing, and before which courts can I claim it?",
+      "vector": {
+        "2": [
+          82,
+          79
+        ],
+        "4": [
+          82,
+          79,
+          62,
+          78
+        ],
+        "6": [
+          82,
+          79,
+          62,
+          78,
+          77,
+          55
+        ],
+        "8": [
+          82,
+          79,
+          62,
+          78,
+          77,
+          55,
+          81,
+          80
+        ]
+      },
+      "hybrid": {
+        "2": [
+          82,
+          79
+        ],
+        "4": [
+          82,
+          79,
+          77,
+          80
+        ],
+        "6": [
+          82,
+          79,
+          62,
+          77,
+          55,
+          80
+        ],
+        "8": [
+          82,
+          79,
+          62,
+          78,
+          77,
+          55,
+          80,
+          28
+        ]
+      },
+      "status": "answered",
+      "answer": "Any person who has suffered material or non-material damage as a result of an infringement of this Regulation has the right to receive compensation from the controller or processor (Article 82(1)). Proceedings to receive compensation shall be brought before the courts of the Member State where the controller or processor has an establishment, or alternatively, before the courts of the Member State where the data subject has their habitual residence, unless the controller or processor is a public authority of a Member State acting in the exercise of its public powers (Article 79(2), Article 82(6)).",
+      "citations": [
+        79,
+        82
+      ]
+    },
+    {
+      "kind": "unanswerable",
+      "expected": [],
+      "question": "What is the corporate tax rate in Ireland?",
+      "vector": {
+        "2": [
+          4,
+          97
+        ],
+        "4": [
+          4,
+          97,
+          99,
+          45
+        ],
+        "6": [
+          4,
+          97,
+          99,
+          45,
+          47,
+          83
+        ],
+        "8": [
+          4,
+          97,
+          99,
+          45,
+          47,
+          83,
+          32,
+          16
+        ]
+      },
+      "hybrid": {
+        "2": [
+          4,
+          27
+        ],
+        "4": [
+          4,
+          97,
+          45,
+          27
+        ],
+        "6": [
+          4,
+          97,
+          99,
+          45,
+          27,
+          51
+        ],
+        "8": [
+          4,
+          97,
+          99,
+          45,
+          47,
+          83,
+          93,
+          27
+        ]
+      },
+      "status": "not_in_context",
+      "answer": null,
+      "citations": []
+    },
+    {
+      "kind": "unanswerable",
+      "expected": [],
+      "question": "How many vacation days must an employer grant under EU law?",
+      "vector": {
+        "2": [
+          88,
+          99
+        ],
+        "4": [
+          88,
+          99,
+          17,
+          4
+        ],
+        "6": [
+          88,
+          99,
+          17,
+          4,
+          18,
+          13
+        ],
+        "8": [
+          88,
+          99,
+          17,
+          4,
+          18,
+          13,
+          97,
+          6
+        ]
+      },
+      "hybrid": {
+        "2": [
+          88
+        ],
+        "4": [
+          88,
+          99
+        ],
+        "6": [
+          88,
+          99,
+          17,
+          6,
+          83,
+          9
+        ],
+        "8": [
+          88,
+          99,
+          17,
+          4,
+          6,
+          27,
+          83,
+          9
+        ]
+      },
+      "status": "not_in_context",
+      "answer": null,
+      "citations": []
+    }
+  ]
+}

@@ -12,6 +12,7 @@ data/out/*
 !data/out/.gitkeep
 !data/out/gdpr.json
 !data/out/parse_report.json
+!data/out/eval.json
 
 # python
 __pycache__/

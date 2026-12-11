@@ -3216,30 +3216,6 @@
         "context": " rules of this Regulation in accordance with Article 98. 4. This Regulation shall be without prejudice to the "
       },
       {
-        "from": 2,
-        "to": 12,
-        "locator": "",
-        "context": "y rules of intermediary service providers in Articles 12 to 15 of that Directive."
-      },
-      {
-        "from": 2,
-        "to": 13,
-        "locator": "",
-        "context": "y rules of intermediary service providers in Articles 12 to 15 of that Directive."
-      },
-      {
-        "from": 2,
-        "to": 14,
-        "locator": "",
-        "context": "y rules of intermediary service providers in Articles 12 to 15 of that Directive."
-      },
-      {
-        "from": 2,
-        "to": 15,
-        "locator": "",
-        "context": "y rules of intermediary service providers in Articles 12 to 15 of that Directive."
-      },
-      {
         "from": 4,
         "to": 27,
         "locator": "",
@@ -6002,52 +5978,10 @@
     ],
     "elaborates": [
       {
-        "recital": 12,
-        "article": 16,
-        "locator": "(2)",
-        "context": "Article 16(2) TFEU mandates the European Parliament and the Council "
-      },
-      {
-        "recital": 13,
-        "article": 2,
-        "locator": "",
-        "context": "nd medium-sized enterprises should draw from Article 2 of the Annex to Commission Recommendation 2003/361/EC "
-      },
-      {
-        "recital": 21,
-        "article": 12,
-        "locator": "",
-        "context": "y rules of intermediary service providers in Articles 12 to 15 of that Directive. That Directive seeks to contribute "
-      },
-      {
-        "recital": 21,
-        "article": 13,
-        "locator": "",
-        "context": "y rules of intermediary service providers in Articles 12 to 15 of that Directive. That Directive seeks to contribute "
-      },
-      {
-        "recital": 21,
-        "article": 14,
-        "locator": "",
-        "context": "y rules of intermediary service providers in Articles 12 to 15 of that Directive. That Directive seeks to contribute "
-      },
-      {
-        "recital": 21,
-        "article": 15,
-        "locator": "",
-        "context": "y rules of intermediary service providers in Articles 12 to 15 of that Directive. That Directive seeks to contribute "
-      },
-      {
         "recital": 106,
         "article": 25,
         "locator": "(6)",
         "context": "tioning of decisions adopted on the basis of Article 25(6) or Article 26(4) of Directive 95/46/EC. In its adequac"
-      },
-      {
-        "recital": 165,
-        "article": 17,
-        "locator": "",
-        "context": "ities in the Member States, as recognised in Article 17 TFEU."
       }
     ],
     "article_to_chapter": [

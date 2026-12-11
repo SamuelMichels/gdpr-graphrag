@@ -75,15 +75,32 @@ ARTICLE_REF = re.compile(
 CHAPTER_REF = re.compile(r"\bChapter\s+([IVX]{1,5})\b")
 
 # Qualifiers that mark the reference as pointing OUTSIDE this Regulation.
+#
+# Two formats escaped an earlier, stricter version of this pattern and put four wrong
+# edges in the graph (Art.2 -> 12/13/14/15, from "Articles 12 to 15 of that Directive"):
+#   - a treaty acronym with no preposition at all: "Article 16(2) TFEU mandates"
+#   - a determiner between the preposition and the instrument: "of that Directive",
+#     "of the Annex to Recommendation"
+# Bare "Regulation" is deliberately absent from the instrument list: "of this Regulation"
+# is an internal reference and must survive.
+# ponytail: the qualifier only inspects the tail of ONE reference, so a coordinated list
+# where only the last member is qualified still slips through — Recital 106's
+# "Article 25(6) or Article 26(4) of Directive 95/46/EC" leaves 25(6) looking internal.
+# One survivor, in a relation that is not loaded into the graph. Widen to look past
+# sibling references only if a similar case ever reaches the REFERENCES edges.
 EXTERNAL_QUALIFIER = re.compile(
-    r"^\s*(?:,\s*)?(?:and\s+)?(?:of|in|to)\s+"
+    r"^\s*(?:,\s*)?(?:and\s+)?"
+    r"(?:"
+    r"(?:of|in|to)\s+(?:the\s+|that\s+|said\s+|Annex\s+to\s+)*"
     r"(?:"
     r"Directive|Decision|Council\s+Regulation|Commission\s+Regulation|"
     r"Regulation\s*\((?:EC|EEC|Euratom)\)|"
     r"Regulation\s*\(EU\)\s*(?:No\s*)?(?!2016/679)\d|"
-    r"the\s+Treaty|the\s+TFEU|TFEU|the\s+Charter|"
-    r"the\s+Staff\s+Regulations|the\s+Rules\s+of\s+Procedure|"
-    r"Protocol|the\s+Convention|the\s+Agreement"
+    r"Treaty|TFEU|TEU|Charter|Annex|Recommendation|"
+    r"Staff\s+Regulations|Rules\s+of\s+Procedure|"
+    r"Protocol|Convention|Agreement"
+    r")"
+    r"|\s*(?:TFEU|TEU)\b"
     r")",
     re.IGNORECASE,
 )

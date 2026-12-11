@@ -1,11 +1,12 @@
 """Load the parsed GDPR corpus into Neo4j.
 
 Reads data/out/gdpr.json — never the raw HTML — so a fresh clone can build the graph
-with no network. The load is idempotent: every write is a MERGE keyed on the natural
-identifier, so re-running replaces properties instead of duplicating nodes.
+with no network. The load is idempotent: nodes are MERGEd on their natural identifier, and
+the corpus edges are dropped and rebuilt, so an edge the parser no longer produces does not
+survive a reload. Nodes are kept because embeddings live on them.
 
-What is deliberately NOT loaded: relations.elaborates. Those 8 edges are the evidence
-behind decision 2 in DECISIONS.md, not a relation the text supports. Recital-to-article
+What is deliberately NOT loaded: relations.elaborates. It is evidence for
+decision 2 in DECISIONS.md, not a relation the text supports. Recital-to-article
 links arrive in the next block as SIMILAR_TO, carrying their similarity score.
 """
 
@@ -37,7 +38,7 @@ CONSTRAINTS = [
 
 
 def aggregate_references(references: list[dict]) -> list[dict]:
-    """Collapse 465 reference occurrences into one edge per (from, to) pair.
+    """Collapse reference occurrences into one edge per (from, to) pair.
 
     One edge per occurrence would make a multigraph: the same path counted three times
     during traversal, inflating any downstream ranking. The occurrence count and the
@@ -60,6 +61,9 @@ def aggregate_references(references: list[dict]) -> list[dict]:
 def load(doc: dict, session) -> None:
     for stmt in CONSTRAINTS:
         session.run(stmt)
+
+    # MERGE alone never removes an edge that left the corpus
+    session.run("MATCH ()-[e:REFERENCES|REFERENCES_CHAPTER|PART_OF|IN_SECTION]->() DELETE e")
 
     session.run(
         "UNWIND $rows AS row MERGE (c:Chapter {number: row.number}) "
@@ -126,7 +130,8 @@ def main() -> None:
             got = counts(session)
 
     for key, expected in (("articles", EXPECTED_ARTICLES), ("recitals", EXPECTED_RECITALS),
-                          ("chapters", EXPECTED_CHAPTERS)):
+                          ("chapters", EXPECTED_CHAPTERS),
+                          ("refs", len(aggregate_references(doc["relations"]["references"])))):
         if got[key] != expected:
             print(f"FAIL {key}: graph has {got[key]}, corpus expects {expected}", file=sys.stderr)
             raise SystemExit(1)

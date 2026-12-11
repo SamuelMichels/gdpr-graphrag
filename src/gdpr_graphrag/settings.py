@@ -19,6 +19,8 @@ DATA_OUT = ROOT / "data" / "out"
 SOURCE_HTML = DATA_RAW / "gdpr.html"
 CORPUS_JSON = DATA_OUT / "gdpr.json"
 PARSE_REPORT = DATA_OUT / "parse_report.json"
+EVAL_QUESTIONS = ROOT / "evals" / "questions.json"
+EVAL_REPORT = DATA_OUT / "eval.json"
 
 # Official source. The TXT/XML endpoint returns a Cellar metadata notice,
 # not the legal text — use TXT/HTML.
@@ -34,3 +36,7 @@ NEO4J_URI = os.getenv("NEO4J_URI", "bolt://localhost:7687")
 NEO4J_USER = os.getenv("NEO4J_USER", "neo4j")
 NEO4J_PASSWORD = os.getenv("NEO4J_PASSWORD", "")
 NEO4J_DATABASE = os.getenv("NEO4J_DATABASE", "neo4j")
+
+# Gemini. No default: an empty key fails at the first embed call with a clear auth
+# error, which is better than a placeholder that looks configured.
+GOOGLE_API_KEY = os.getenv("GOOGLE_API_KEY", "")
